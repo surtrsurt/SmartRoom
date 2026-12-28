@@ -48,7 +48,7 @@ export class HomeViewModel {
     const token = this.tokenStore.getToken()
     const roomNo = this.tokenStore.getRoomNo()
 
-    hilog.info(0x0000, 'HomeViewModel', 'loadRoomState: token=%{public}s, roomNo=%{public}s', token, roomNo)
+    hilog.info(0x0000, 'HomeViewModel', 'loadRoomState started')
 
     if (!roomNo) {
       ToastUtils.show('房间号无效')
@@ -76,7 +76,7 @@ export class HomeViewModel {
 
     try {
       const state = await this.repository.getState(token, roomNo)
-      hilog.info(0x0000, 'HomeViewModel', 'getState result: roomNo=%{public}s, firstName=%{public}s', state.roomNo, state.firstName)
+      hilog.info(0x0000, 'HomeViewModel', 'getState succeeded')
       this.roomNo = state.roomNo
       this.firstName = state.firstName
       this.roomState = state

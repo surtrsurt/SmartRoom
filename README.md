@@ -31,6 +31,8 @@ hvigor --build-mode release assembleApp
 hvigor clean
 ```
 
+仓库不包含签名材料，未配置签名时生成未签名包。真机调试或发布前，在本机通过 DevEco Studio 的 `File > Project Structure > Project > Signing Configs` 配置对应的调试或发布签名。DevEco Studio 26.0.1 起新增签名配置默认保存到 `.sign/sign-config.json5`，该目录已加入 Git 忽略规则；更早版本若将签名写入 `build-profile.json5`，请勿提交这些本地修改。签名文件请保存在工程目录之外或 `.sign/` 下。
+
 ## 项目结构（三层架构）
 
 ```

@@ -10,3 +10,7 @@
 /.clang-tidy
 **/.test
 /.appanalyzer
+
+# 本地签名材料
+/.sign/
+*.p12
